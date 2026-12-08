@@ -1,0 +1,21 @@
+project:
+  name: E-Commerce Analytics Platform
+  version: 0.1.0
+
+data:
+  raw_directory: data/raw/
+  processed_directory: data/processed/
+  sample_directory: data/sample/
+
+analytics:
+  currency: INR
+  top_products_limit: 10
+  top_customers_limit: 10
+
+dashboard:
+  title: E-Commerce Business Analytics
+  theme: light
+
+reporting:
+  output_directory: reports/
+  format: json
